@@ -26,3 +26,4 @@ To publish the website, open the repository's **Settings → Pages**, choose **D
 ## Concept contact details
 
 The email and phone number shown on the website are demonstration placeholders for the course project.
+
